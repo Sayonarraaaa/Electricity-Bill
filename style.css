@@ -1,0 +1,117 @@
+/* Background */
+body {
+    font-family: Arial, sans-serif;
+    background: #1e293b; /* dark navy */
+    color: #f1f5f9;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Button */
+button {
+    background: #c15cc9;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+button:hover {
+    background: #b60fc2;
+}
+
+/* Modal background */
+.modal {
+    display: flex;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal box */
+.modal-content {
+    background: white;
+    color: #111;
+    padding: 20px;
+    border-radius: 12px;
+    width: 380px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    position: relative;
+}
+
+/* Close button */
+.close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+}
+.close:hover {
+    color: red;
+}
+
+/* Form */
+label {
+    display: block;
+    margin: 8px 0 4px;
+    font-size: 14px;
+    font-weight: bold;
+}
+input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+input:focus, select:focus {
+    outline: none;
+    border: 2px solid #cab2cc;
+    box-shadow: 0 0 4px #c15cc9;
+}
+
+/* Submit button */
+.modal-content button[type="submit"] {
+    width: 96%;
+    background: #c15cc9;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.2s;
+    margin-top: 10px;
+    margin-left: 7px;
+}
+.modal-content button[type="submit"]:hover {
+    background: #b60fc2;
+}
+.result-box { 
+    background: #f8fafc; 
+    padding: 15px; 
+    border-radius: 8px; 
+    margin: 15px 0; 
+    border: 2px dashed #e368ff;
+    color: #111; }
+
+.result-box p {
+    margin: 6px 0;
+    font-size: 15px;
+}
